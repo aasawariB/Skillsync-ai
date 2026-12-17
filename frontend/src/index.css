@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#0a0a0f] text-white font-sans;
+    min-height: 100vh;
+  }
+
+  #root { min-height: 100vh; }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #0a0a0f; }
+  ::-webkit-scrollbar-thumb { background: #3f3f5a; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #6366f1; }
+}
+
+@layer components {
+
+  /* ── Buttons ── */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold rounded-xl text-white transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2 focus:ring-offset-[#0a0a0f];
+    background: linear-gradient(135deg, #7c3aed, #6366f1, #8b5cf6);
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+  }
+  .btn-primary:hover:not(:disabled) {
+    box-shadow: 0 0 30px rgba(139, 92, 246, 0.5);
+    transform: translateY(-1px);
+  }
+  .btn-primary:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 text-sm font-semibold rounded-xl text-slate-200 border transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-2 focus:ring-violet-500 focus:ring-offset-2 focus:ring-offset-[#0a0a0f];
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(255,255,255,0.12);
+    backdrop-filter: blur(8px);
+  }
+  .btn-secondary:hover:not(:disabled) {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.2);
+    transform: translateY(-1px);
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-4 py-2 text-sm font-medium text-slate-400 rounded-lg transition-all duration-200 hover:text-white hover:bg-white/5;
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    @apply rounded-2xl p-6 backdrop-blur-sm;
+  }
+  .card-hover {
+    @apply transition-all duration-300;
+  }
+  .card-hover:hover {
+    background: rgba(255,255,255,0.07);
+    border-color: rgba(139,92,246,0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3), 0 0 0 1px rgba(139,92,246,0.1);
+  }
+
+  .glass-card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(16px);
+    @apply rounded-2xl;
+  }
+
+  /* ── Inputs ── */
+  .input-field {
+    @apply w-full px-4 py-3 text-sm text-white placeholder-slate-500 rounded-xl border transition-all duration-200 focus:outline-none;
+    background: rgba(255,255,255,0.05);
+    border-color: rgba(255,255,255,0.1);
+  }
+  .input-field:focus {
+    border-color: rgba(139,92,246,0.6);
+    box-shadow: 0 0 0 3px rgba(139,92,246,0.15);
+    background: rgba(255,255,255,0.07);
+  }
+
+  .label {
+    @apply block text-sm font-medium text-slate-300 mb-1.5;
+  }
+
+  /* ── Badges ── */
+  .badge { @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-semibold; }
+  .badge-green { @apply badge bg-emerald-500/15 text-emerald-400 border border-emerald-500/20; }
+  .badge-red { @apply badge bg-red-500/15 text-red-400 border border-red-500/20; }
+  .badge-violet { @apply badge bg-violet-500/15 text-violet-300 border border-violet-500/20; }
+  .badge-blue { @apply badge bg-blue-500/15 text-blue-300 border border-blue-500/20; }
+  .badge-amber { @apply badge bg-amber-500/15 text-amber-300 border border-amber-500/20; }
+  .badge-pink { @apply badge bg-pink-500/15 text-pink-300 border border-pink-500/20; }
+
+  /* ── Typography ── */
+  .section-title { @apply text-base font-semibold text-white; }
+  .section-subtitle { @apply text-sm text-slate-400 mt-0.5; }
+  .heading-xl { @apply font-display font-extrabold tracking-tight text-white; }
+
+  /* ── Sidebar nav ── */
+  .nav-link {
+    @apply flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium text-slate-400 transition-all duration-200;
+  }
+  .nav-link:hover {
+    @apply text-white;
+    background: rgba(255,255,255,0.06);
+  }
+  .nav-link.active {
+    @apply text-white;
+    background: rgba(139,92,246,0.2);
+    border: 1px solid rgba(139,92,246,0.3);
+  }
+}
+
+@layer utilities {
+  /* ── Gradient text ── */
+  .text-gradient {
+    background: linear-gradient(135deg, #a78bfa 0%, #818cf8 40%, #ec4899 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, #22d3ee 0%, #818cf8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  /* ── Background effects ── */
+  .bg-hero-glow {
+    background:
+      radial-gradient(ellipse 80% 60% at 50% -5%, rgba(139,92,246,0.18) 0%, transparent 65%),
+      radial-gradient(ellipse 50% 40% at 80% 20%, rgba(236,72,153,0.08) 0%, transparent 60%),
+      #0a0a0f;
+  }
+
+  .bg-mesh {
+    background-image:
+      radial-gradient(at 20% 30%, rgba(139,92,246,0.12) 0px, transparent 50%),
+      radial-gradient(at 80% 70%, rgba(99,102,241,0.1) 0px, transparent 50%),
+      radial-gradient(at 60% 10%, rgba(236,72,153,0.07) 0px, transparent 50%);
+  }
+
+  .bg-grid-pattern {
+    background-image: linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* ── Glow effects ── */
+  .glow-violet { box-shadow: 0 0 30px rgba(139,92,246,0.4); }
+  .glow-pink { box-shadow: 0 0 30px rgba(236,72,153,0.4); }
+  .border-glow { border-color: rgba(139,92,246,0.5) !important; box-shadow: 0 0 0 1px rgba(139,92,246,0.2); }
+
+  /* ── Shimmer loading ── */
+  .shimmer {
+    background: linear-gradient(90deg, rgba(255,255,255,0.03) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.03) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+}

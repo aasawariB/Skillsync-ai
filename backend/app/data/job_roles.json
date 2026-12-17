@@ -1,0 +1,83 @@
+{
+  "Data Analyst": {
+    "required_skills": [
+      "SQL", "Python", "Excel", "Tableau", "Power BI", "Statistics",
+      "Data Visualization", "Pandas", "Numpy", "Data Cleaning",
+      "A/B Testing", "Google Sheets", "R", "EDA", "Hypothesis Testing",
+      "Business Intelligence", "Reporting", "DAX", "Looker", "Data Studio"
+    ]
+  },
+  "Data Scientist": {
+    "required_skills": [
+      "Python", "Machine Learning", "Statistics", "SQL", "Pandas", "Numpy",
+      "Scikit-Learn", "TensorFlow", "PyTorch", "Deep Learning", "NLP",
+      "Data Visualization", "Feature Engineering", "EDA", "Matplotlib",
+      "Seaborn", "R", "Hypothesis Testing", "A/B Testing", "Jupyter"
+    ]
+  },
+  "ML Engineer": {
+    "required_skills": [
+      "Python", "Machine Learning", "TensorFlow", "PyTorch", "Scikit-Learn",
+      "Deep Learning", "MLOps", "Docker", "Kubernetes", "SQL", "Spark",
+      "Airflow", "Feature Engineering", "NLP", "Computer Vision",
+      "Git", "Linux", "REST API", "AWS", "CI/CD"
+    ]
+  },
+  "AI Engineer": {
+    "required_skills": [
+      "Python", "LLM", "Transformers", "NLP", "PyTorch", "TensorFlow",
+      "Machine Learning", "Deep Learning", "REST API", "FastAPI", "Docker",
+      "Kubernetes", "AWS", "Git", "Prompt Engineering", "Vector Databases",
+      "Langchain", "OpenAI API", "Fine-tuning", "MLOps"
+    ]
+  },
+  "Full Stack Developer": {
+    "required_skills": [
+      "JavaScript", "TypeScript", "React", "NodeJS", "HTML", "CSS",
+      "SQL", "MongoDB", "REST API", "Git", "Docker", "AWS",
+      "Express", "PostgreSQL", "Redis", "GraphQL", "CI/CD",
+      "Linux", "Tailwind", "Testing"
+    ]
+  },
+  "Frontend Developer": {
+    "required_skills": [
+      "JavaScript", "TypeScript", "React", "HTML", "CSS", "Tailwind",
+      "Redux", "GraphQL", "Git", "Webpack", "Vite", "Testing",
+      "REST API", "Responsive Design", "Vue", "Angular",
+      "Performance Optimization", "Accessibility", "Figma", "SASS"
+    ]
+  },
+  "Backend Developer": {
+    "required_skills": [
+      "Python", "JavaScript", "NodeJS", "SQL", "PostgreSQL", "MongoDB",
+      "REST API", "Docker", "Git", "Redis", "Linux", "AWS",
+      "FastAPI", "Django", "Express", "GraphQL", "Microservices",
+      "CI/CD", "Testing", "Kubernetes"
+    ]
+  },
+  "DevOps Engineer": {
+    "required_skills": [
+      "Docker", "Kubernetes", "AWS", "Linux", "CI/CD", "Git",
+      "Terraform", "Ansible", "Jenkins", "Bash", "Python",
+      "Monitoring", "Nginx", "GitHub Actions", "Azure", "GCP",
+      "Networking", "Security", "Helm", "Prometheus"
+    ]
+  },
+  "Cloud Engineer": {
+    "required_skills": [
+      "AWS", "Azure", "GCP", "Docker", "Kubernetes", "Terraform",
+      "Linux", "Networking", "CI/CD", "Python", "Bash",
+      "Security", "Serverless", "S3", "EC2", "Lambda",
+      "CloudFormation", "Monitoring", "Git", "Ansible"
+    ]
+  },
+  "UI/UX Designer": {
+    "required_skills": [
+      "Figma", "Adobe XD", "Prototyping", "Wireframing", "User Research",
+      "Usability Testing", "Design Systems", "HTML", "CSS",
+      "Responsive Design", "Accessibility", "Sketch", "Zeplin",
+      "Typography", "Color Theory", "Information Architecture",
+      "Interaction Design", "Adobe Illustrator", "Photoshop", "Framer"
+    ]
+  }
+}

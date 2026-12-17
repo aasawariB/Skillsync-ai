@@ -1,0 +1,48 @@
+{
+  "programming_languages": [
+    "python", "javascript", "typescript", "java", "c", "c++", "c#", "r", "go", "rust",
+    "kotlin", "swift", "php", "ruby", "scala", "matlab", "bash", "shell", "perl", "dart"
+  ],
+  "web_frontend": [
+    "html", "css", "react", "angular", "vue", "nextjs", "nuxtjs", "svelte", "tailwind",
+    "bootstrap", "sass", "scss", "webpack", "vite", "jquery", "redux", "graphql"
+  ],
+  "web_backend": [
+    "nodejs", "express", "fastapi", "django", "flask", "spring", "laravel", "rails",
+    "asp.net", "nestjs", "restapi", "rest", "api", "microservices", "websockets"
+  ],
+  "databases": [
+    "sql", "mysql", "postgresql", "mongodb", "sqlite", "redis", "elasticsearch",
+    "cassandra", "dynamodb", "firebase", "supabase", "oracle", "mssql", "nosql"
+  ],
+  "data_science": [
+    "pandas", "numpy", "matplotlib", "seaborn", "plotly", "scikit-learn", "scipy",
+    "statistics", "data analysis", "data visualization", "data cleaning", "eda",
+    "feature engineering", "hypothesis testing", "a/b testing", "regression",
+    "classification", "clustering", "time series"
+  ],
+  "machine_learning": [
+    "machine learning", "deep learning", "neural networks", "tensorflow", "pytorch",
+    "keras", "scikit-learn", "xgboost", "lightgbm", "random forest", "svm",
+    "natural language processing", "nlp", "computer vision", "opencv", "transformers",
+    "bert", "gpt", "llm", "reinforcement learning", "mlops"
+  ],
+  "bi_tools": [
+    "tableau", "power bi", "looker", "metabase", "qlik", "excel", "google sheets",
+    "data studio", "superset", "dax", "power query"
+  ],
+  "cloud": [
+    "aws", "azure", "gcp", "google cloud", "ec2", "s3", "lambda", "cloudformation",
+    "terraform", "kubernetes", "docker", "containerization", "serverless",
+    "cloud computing", "devops", "ci/cd", "github actions", "jenkins"
+  ],
+  "tools": [
+    "git", "github", "gitlab", "bitbucket", "jira", "confluence", "linux", "unix",
+    "bash scripting", "postman", "swagger", "vs code", "jupyter", "anaconda",
+    "airflow", "spark", "hadoop", "kafka", "dbt", "snowflake"
+  ],
+  "soft_skills": [
+    "communication", "teamwork", "problem solving", "leadership", "project management",
+    "agile", "scrum", "critical thinking", "time management"
+  ]
+}
